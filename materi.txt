@@ -1,0 +1,171 @@
+🟢 TAHAP 1 — DASAR WEB (PEMULA)
+1. HTML (HyperText Markup Language)
+Bahasa dasar untuk membuat struktur halaman web.
+Ibarat “tulang dan otot” dari web.
+📌 Pelajari:
+Struktur dasar HTML (<html>, <head>, <body>)
+Tag teks: <h1>-<h6>, <p>, <strong>, <em>
+Tag gambar dan link: <img>, <a>
+List: <ul>, <ol>, <li>
+Formulir: <form>, <input>, <textarea>, <select>
+Tabel: <table>, <tr>, <td>, <th>
+Semantic tags: <header>, <nav>, <article>, <footer>
+🛠 Tools latihan:
+CodePen
+W3Schools
+
+
+
+2. CSS (Cascading Style Sheets)
+Bahasa styling buat mempercantik halaman HTML.
+📌 Pelajari:
+Selektor & properti dasar (color, background, font, margin, padding)
+Box Model
+Display: block, inline, inline-block, none
+Position: relative, absolute, fixed, sticky
+Flexbox & Grid (layout modern)
+Responsive Web Design (media query)
+🛠 Tools latihan:
+CSS Diner (game belajar selector)
+Flexbox Froggy, Grid Garden
+
+
+
+3. JavaScript Dasar
+Buat web jadi interaktif (tombol bisa diklik, muncul pop-up, dsb).
+📌 Pelajari:
+Variabel (var, let, const)
+Tipe data: string, number, array, object, boolean
+Operator (matematika, logika, perbandingan)
+Conditional: if, else, switch
+Loop: for, while, forEach
+Function (fungsi)
+Event Handling (onclick, onchange, dll)
+DOM Manipulation (document.getElementById(), .innerText, .style)
+🛠 Tools latihan:
+JSFiddle
+JavaScript.info
+
+
+
+🟡 TAHAP 2 — FRONT-END LANJUTAN
+4. JavaScript Lanjutan (ES6+)
+Versi modern dari JS
+📌 Pelajari:
+Arrow Function
+Template Literals
+Array methods: map(), filter(), reduce()
+Spread & Rest Operator (...)
+Destructuring
+Promise, Async/Await (handle proses loading data)
+
+
+
+5. DOM Lanjutan dan Fetch API
+Untuk berinteraksi lebih dalam dengan halaman dan data.
+📌 Pelajari:
+Manipulasi Class dan Style
+Buat elemen dengan JS
+Fetch API (mengambil data dari server)
+Konsumsi API publik (misal: API cuaca, Al-Qur’an API, dll)
+
+
+
+6. Framework CSS (Pilihan)
+Membantu styling jadi lebih cepat & konsisten.
+📌 Pilihan:
+Bootstrap (komponen siap pakai)
+Tailwind CSS (utility-first, fleksibel)
+
+
+
+7. Library Front-End (pilih salah satu)
+Untuk membuat aplikasi web dinamis dan rapi.
+📌 Pilihan:
+React.js (terpopuler, support banyak perusahaan)
+Vue.js / Svelte (opsional)
+Pelajari:
+Komponen
+Props dan State
+Event Handling
+Conditional Rendering
+Lifecycle (React: useEffect)
+Routing (React Router)
+
+
+
+🔵 TAHAP 3 — BACK-END DEVELOPMENT
+8. Bahasa Back-End (pilih satu)
+Digunakan untuk mengatur logika server dan data.
+📌 Pilihan:
+Node.js + Express.js (JavaScript)
+Django / Flask (Python)
+Laravel (PHP)
+Pelajari:
+HTTP Methods: GET, POST, PUT, DELETE
+Routing (URL → fungsi tertentu)
+Middleware
+Membuat API (RESTful API)
+
+
+
+9. Database
+Untuk menyimpan dan mengambil data pengguna.
+📌 SQL (struktur tabel):
+MySQL
+PostgreSQL
+📌 NoSQL (struktur bebas):
+MongoDB
+Pelajari:
+CRUD (Create, Read, Update, Delete)
+Relasi antar tabel (SQL)
+Query dasar (SELECT, WHERE, JOIN)
+
+
+
+10. Autentikasi & Autorisasi
+Menangani login dan keamanan data.
+Pelajari:
+Hash password (misal pakai bcrypt)
+JWT (JSON Web Token)
+Session dan Cookies
+
+
+
+🟣 TAHAP 4 — FULL STACK & DEPLOY
+11. Full-Stack Integration
+Gabungkan front-end, back-end, dan database.
+📌 Proyek:
+Web catatan Qur’an
+Web manajemen santri
+Web toko online
+Web sistem peminjaman buku
+
+
+
+12. Version Control
+Untuk kolaborasi dan backup kode.
+📌 Pelajari:
+Git (init, add, commit, push, pull)
+GitHub (buat repo, upload, clone)
+Branch dan merge
+
+
+
+13. Deployment
+Biar website kamu bisa diakses online.
+📌 Hosting:
+Front-End: Vercel, Netlify
+Full-Stack: Render, Railway, Firebase, VPS
+📌 Domain:
+Freenom (gratis)
+Niagahoster, Domainesia, dll (berbayar)
+
+
+
+14. CI/CD (opsional)
+Kalau kamu pengen kerja di perusahaan nanti.
+📌 Tools:
+GitHub Actions
+Docker
+Jenkins (lanjutan)

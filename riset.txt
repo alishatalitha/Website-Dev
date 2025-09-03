@@ -1,0 +1,71 @@
+Web development (web dev) adalah proses membuat dan memelihara website atau aplikasi web yang bisa diakses lewat internet. Proses ini mencakup segala hal mulai dari desain tampilan (front-end) sampai logika di balik layar (back-end), serta pengelolaan database, keamanan, dan performansi server.
+Berikut ringkasan jenis-jenis web development:
+
+1. Front-End Development (Client Side)
+➡️ Bagian yang dilihat dan digunakan oleh pengguna.
+Teknologi yang digunakan:
+HTML (HyperText Markup Language): struktur dasar halaman web
+CSS (Cascading Style Sheets): tampilan dan desain
+JavaScript: logika interaktif (misalnya tombol, menu, animasi)
+
+
+Tools/Libraries populer:
+React.js
+Vue.js
+Bootstrap
+Tailwind CSS
+
+
+Contoh pekerjaan:
+Membuat halaman beranda (home)
+Mendesain form login
+Menambahkan animasi saat hover tombol
+
+
+
+2. Back-End Development (Server Side)
+➡️ Bagian belakang layar yang memproses data dan menyimpan informasi.
+Bahasa dan teknologi populer:
+Node.js (JavaScript)
+PHP
+Python (Django, Flask)
+Ruby on Rails
+Java / Spring Boot
+Databases: MySQL, PostgreSQL, MongoDB
+
+
+Contoh pekerjaan:
+Menyimpan data pengguna ke database
+Mengatur login/logout
+Memproses pembayaran
+
+
+
+3. Full-Stack Development
+➡️ Gabungan front-end dan back-end. Full-stack developer bisa mengerjakan seluruh aspek website dari ujung ke ujung.
+
+4. DevOps & Deployment
+➡️ Mengelola pengiriman web ke internet.
+Tools:
+GitHub/GitLab
+Docker
+CI/CD (Continuous Integration/Deployment)
+Hosting (Vercel, Netlify, Firebase, VPS, dll)
+
+
+
+5. Desain Web (UI/UX Design) (Sering dikerjakan juga oleh DKV)
+➡️ Membuat desain user interface (tampilan) dan pengalaman pengguna.
+Tools:
+Figma
+Adobe XD
+Sketch
+
+
+
+Alur Singkat Membangun Website:
+Rancang desain → (misalnya di Figma)
+Koding Front-End → HTML, CSS, JS
+Koding Back-End → API, database, logika
+Uji coba → Test fungsi dan tampilan
+Deploy → Upload ke internet
